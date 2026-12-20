@@ -1,0 +1,9 @@
+{
+    "version": 1,
+    "scenario": "Bark_CAESIUS_Start",
+    "nodes":
+    [
+        { "id": 1, "type": "Dialogue", "comment": "【仮の台詞】本人が書き直す（ステージ開始。話し手が操作中の子なら頭の上、ほかは右上の窓）", "speaker": "CAESIUS", "body": "よし、行こうか。", "next": 2 },
+        { "id": 2, "type": "Dialogue", "speaker": "AURUM", "body": "うん！ 後ろはまかせて！", "next": -1 }
+    ]
+}

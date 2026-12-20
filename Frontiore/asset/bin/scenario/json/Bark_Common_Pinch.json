@@ -1,0 +1,8 @@
+{
+    "version": 1,
+    "scenario": "Bark_Common_Pinch",
+    "nodes":
+    [
+        { "id": 1, "type": "Dialogue", "comment": "【仮の台詞】本人が書き直す（HP が少なくなった時。どの子でも出る共通の台詞）", "speaker": "AURUM", "body": "無理しないで！ いったん下がろう！", "next": -1 }
+    ]
+}

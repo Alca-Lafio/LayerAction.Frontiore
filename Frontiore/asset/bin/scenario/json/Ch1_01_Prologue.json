@@ -1,0 +1,13 @@
+{
+    "version": 1,
+    "scenario": "Ch1_01_Prologue",
+    "nodes":
+    [
+        { "id": 1, "type": "Dialogue", "comment": "【仮の台詞】本人が書き直す。黒から明けて始まる", "events": [ { "type": "FadeOut", "value": "0" }, { "type": "Wait", "value": "0.3" }, { "type": "FadeIn", "value": "0.8" } ], "background": "Pixel-art-style-living-room1.jpg", "speaker": "NOIR", "body": "……行くのか", "next": 2 },
+        { "id": 2, "type": "Dialogue", "comment": "【骨の立ち絵】expression＝会話の動きの名前（_Motion.json の Talk_<名前>）。CAESIUS は骨で描かれる", "expression": "Normal", "speaker": "CAESIUS", "body": "様子を見てくるだけだよ。すぐ予定", "next": 3 },
+        { "id": 3, "type": "Dialogue", "comment": "【仮】残る3人を左に並べる（先に書いた子ほど中央寄り）", "left": ["BLANCHE", "NOIR", "PALE_BLUE"], "speaker": "BLANCHE", "body": "いってらっしゃい。気をつけて。", "next": 31 },
+        { "id": 31, "type": "Dialogue", "speaker": "PALE_BLUE", "body": "お土産も待ってるわね", "next": 4 },
+        { "id": 4, "type": "Dialogue", "comment": "【仮】暗転の裏で場面転換（港へ）", "events": [ { "type": "FadeOut", "value": "0.6" }, { "type": "Wait", "value": "0.4" }, { "type": "FadeIn", "value": "0.6" } ], "background": "Pier-in-a-port-town1.jpg", "portrait": "CAESIUS", "expression": "Normal", "speaker": "CAESIUS", "body": "……さて、行こうか。", "next": 5 },
+        { "id": 5, "type": "Dialogue", "comment": "【仮】演出だけのノード：最後に暗くしてからステージへ", "events": [ { "type": "FadeOut", "value": "0.6" } ], "body": "", "next": -1 }
+    ]
+}

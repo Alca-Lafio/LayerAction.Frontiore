@@ -1,0 +1,9 @@
+{
+    "version": 1,
+    "scenario": "Ch1_02_AfterStage1",
+    "nodes":
+    [
+        { "id": 1, "type": "Dialogue", "comment": "【仮の台詞】本人が書き直す", "background": "Pier-in-a-port-town3.jpg", "speaker": "CAESIUS", "body": "ふう……なんとか抜けられたな。", "next": 2 },
+        { "id": 2, "type": "Dialogue", "speaker": "AURUM", "body": "やっと追いついた！ 一人で先に行かないでって言ったのに！", "next": -1 }
+    ]
+}

@@ -1,0 +1,11 @@
+{
+    "version": 1,
+    "scenario": "Ch1_03_ToTheHarbor",
+    "nodes":
+    [
+        { "id": 1, "type": "Dialogue", "comment": "【仮の台詞】本人が書き直す",
+          "events": [ { "type": "FadeOut", "value": "0" }, { "type": "FadeIn", "value": "0.6" } ],
+          "background": "Pixel-art-style-port-warehouse2.jpg", "speaker": "AURUM", "body": "このあたり、倉庫ばっかりだね。", "next": 2 },
+        { "id": 2, "type": "Dialogue", "speaker": "CAESIUS", "body": "奥まで見ておこう。離れるなよ。", "next": -1 }
+    ]
+}

@@ -1,0 +1,6 @@
+TargetKind,TargetID,ActionKind,StepIndex,ParamName,Value
+Enemy,Default,Attack,,attackRange,3
+Enemy,Default,Attack,,projectileRange,6
+Enemy,Default,Body,,requiredHitCount,2
+Enemy,Default,Body,,collisionSizeX,1
+Enemy,Default,Body,,collisionSizeY,1

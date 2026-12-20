@@ -1,0 +1,853 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="Current" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClInclude Include="headerFolder\resource.h">
+      <Filter>ヘッダーファイル</Filter>
+    </ClInclude>
+    <ClInclude Include="headerFolder\System\cls_Input.h">
+      <Filter>ヘッダーファイル\System</Filter>
+    </ClInclude>
+    <ClInclude Include="headerFolder\System\cls_Object.h">
+      <Filter>ヘッダーファイル\System</Filter>
+    </ClInclude>
+    <ClInclude Include="headerFolder\System\cls_sound.h">
+      <Filter>ヘッダーファイル\System</Filter>
+    </ClInclude>
+    <ClInclude Include="headerFolder\System\SoundBank.h">
+      <Filter>ヘッダーファイル\System</Filter>
+    </ClInclude>
+    <ClInclude Include="headerFolder\System\Renderer.h">
+      <Filter>ヘッダーファイル\System</Filter>
+    </ClInclude>
+    <ClInclude Include="headerFolder\System\Texture.h">
+      <Filter>ヘッダーファイル\System</Filter>
+    </ClInclude>
+    <ClInclude Include="headerFolder\System\Vector.h">
+      <Filter>ヘッダーファイル\System</Filter>
+    </ClInclude>
+    <ClInclude Include="headerFolder\mainHeader\Character.h">
+      <Filter>ヘッダーファイル\GameHeader</Filter>
+    </ClInclude>
+    <ClInclude Include="headerFolder\mainHeader\TitleWalker.h">
+      <Filter>ヘッダーファイル\GameHeader</Filter>
+    </ClInclude>
+    <ClInclude Include="headerFolder\mainHeader\TitleGif.h">
+      <Filter>ヘッダーファイル\GameHeader</Filter>
+    </ClInclude>
+    <ClInclude Include="headerFolder\mainHeader\classCompile_Scene.h">
+      <Filter>ヘッダーファイル\GameHeader</Filter>
+    </ClInclude>
+    <ClInclude Include="headerFolder\mainHeader\Game.h">
+      <Filter>ヘッダーファイル\GameHeader</Filter>
+    </ClInclude>
+    <ClInclude Include="headerFolder\mainHeader\ItemBtnDataList.h">
+      <Filter>ヘッダーファイル\GameHeader</Filter>
+    </ClInclude>
+    <ClInclude Include="headerFolder\mainHeader\RootGameData.h">
+      <Filter>ヘッダーファイル\GameHeader</Filter>
+    </ClInclude>
+    <ClInclude Include="headerFolder\mainHeader\sceneManager.h">
+      <Filter>ヘッダーファイル\GameHeader</Filter>
+    </ClInclude>
+    <ClInclude Include="headerFolder\mainHeader\scene\sceneCharaList.h">
+      <Filter>ヘッダーファイル\sceneHeader</Filter>
+    </ClInclude>
+    <ClInclude Include="headerFolder\mainHeader\scene\sceneItemTalk.h">
+      <Filter>ヘッダーファイル\sceneHeader</Filter>
+    </ClInclude>
+    <ClInclude Include="headerFolder\mainHeader\scene\sceneStoryMap.h">
+      <Filter>ヘッダーファイル\sceneHeader</Filter>
+    </ClInclude>
+    <ClInclude Include="headerFolder\mainHeader\scene\sceneBoneAnim.h">
+      <Filter>ヘッダーファイル\sceneHeader</Filter>
+    </ClInclude>
+    <ClInclude Include="headerFolder\mainHeader\scene\sceneStoryEditor.h">
+      <Filter>ヘッダーファイル\sceneHeader</Filter>
+    </ClInclude>
+    <ClInclude Include="headerFolder\mainHeader\scene\sceneCharaSelect.h">
+      <Filter>ヘッダーファイル\sceneHeader</Filter>
+    </ClInclude>
+    <ClInclude Include="headerFolder\mainHeader\StoryParty.h">
+      <Filter>ヘッダーファイル\GameHeader</Filter>
+    </ClInclude>
+    <ClInclude Include="headerFolder\mainHeader\StoryMapEditTypes.h">
+      <Filter>ヘッダーファイル\GameHeader</Filter>
+    </ClInclude>
+    <ClInclude Include="headerFolder\mainHeader\TalkController.h">
+      <Filter>ヘッダーファイル\GameHeader</Filter>
+    </ClInclude>
+    <ClInclude Include="headerFolder\mainHeader\StoryFlow.h">
+      <Filter>ヘッダーファイル\GameHeader</Filter>
+    </ClInclude>
+    <ClInclude Include="headerFolder\mainHeader\TalkStageView.h">
+      <Filter>ヘッダーファイル\GameHeader</Filter>
+    </ClInclude>
+    <ClInclude Include="headerFolder\mainHeader\BoneSkeleton.h">
+      <Filter>ヘッダーファイル\GameHeader</Filter>
+    </ClInclude>
+    <ClInclude Include="headerFolder\mainHeader\BoneMotion.h">
+      <Filter>ヘッダーファイル\GameHeader</Filter>
+    </ClInclude>
+    <ClInclude Include="headerFolder\mainHeader\BoneAnimEditorWindow.h">
+      <Filter>ヘッダーファイル\GameHeader</Filter>
+    </ClInclude>
+    <ClInclude Include="headerFolder\textUtility\ChoiceView.h">
+      <Filter>ヘッダーファイル\textUtility</Filter>
+    </ClInclude>
+    <ClInclude Include="headerFolder\textUtility\DialogueView.h">
+      <Filter>ヘッダーファイル\textUtility</Filter>
+    </ClInclude>
+    <ClInclude Include="headerFolder\textUtility\LogView.h">
+      <Filter>ヘッダーファイル\textUtility</Filter>
+    </ClInclude>
+    <ClInclude Include="headerFolder\textUtility\TextBlock.h">
+      <Filter>ヘッダーファイル\textUtility</Filter>
+    </ClInclude>
+    <ClInclude Include="headerFolder\textUtility\UiCommon.h">
+      <Filter>ヘッダーファイル\textUtility</Filter>
+    </ClInclude>
+    <ClInclude Include="headerFolder\textUtility\UiFontId.h">
+      <Filter>ヘッダーファイル\textUtility</Filter>
+    </ClInclude>
+    <ClInclude Include="headerFolder\textUtility\UiInputCommand.h">
+      <Filter>ヘッダーファイル\textUtility</Filter>
+    </ClInclude>
+    <ClInclude Include="headerFolder\textUtility\UiMode.h">
+      <Filter>ヘッダーファイル\textUtility</Filter>
+    </ClInclude>
+    <ClInclude Include="headerFolder\textUtility\UiRenderer.h">
+      <Filter>ヘッダーファイル\textUtility</Filter>
+    </ClInclude>
+    <ClInclude Include="headerFolder\textUtility\UiScale.h">
+      <Filter>ヘッダーファイル\textUtility</Filter>
+    </ClInclude>
+    <ClInclude Include="headerFolder\textUtility\UiSystem.h">
+      <Filter>ヘッダーファイル\textUtility</Filter>
+    </ClInclude>
+    <ClInclude Include="headerFolder\textUtility\UtfConvert.h">
+      <Filter>ヘッダーファイル\textUtility</Filter>
+    </ClInclude>
+    <ClInclude Include="headerFolder\textUtility\Scenario\NovelFlagSystem.h">
+      <Filter>ヘッダーファイル\textUtility\Scenario</Filter>
+    </ClInclude>
+    <ClInclude Include="headerFolder\textUtility\Scenario\NovelJsonTypes.h">
+      <Filter>ヘッダーファイル\textUtility\Scenario</Filter>
+    </ClInclude>
+    <ClInclude Include="headerFolder\textUtility\Scenario\NovelLoader.h">
+      <Filter>ヘッダーファイル\textUtility\Scenario</Filter>
+    </ClInclude>
+    <ClInclude Include="headerFolder\textUtility\Scenario\NovelTypes.h">
+      <Filter>ヘッダーファイル\textUtility\Scenario</Filter>
+    </ClInclude>
+    <ClInclude Include="headerFolder\textUtility\Scenario\ScenarioBinaryLoader.h">
+      <Filter>ヘッダーファイル\textUtility\Scenario</Filter>
+    </ClInclude>
+    <ClInclude Include="headerFolder\textUtility\Scenario\ScenarioCompiler.h">
+      <Filter>ヘッダーファイル\textUtility\Scenario</Filter>
+    </ClInclude>
+    <ClInclude Include="headerFolder\textUtility\Scenario\ScenarioLog.h">
+      <Filter>ヘッダーファイル\textUtility\Scenario</Filter>
+    </ClInclude>
+    <ClInclude Include="headerFolder\textUtility\Scenario\ScenarioRunner.h">
+      <Filter>ヘッダーファイル\textUtility\Scenario</Filter>
+    </ClInclude>
+    <ClInclude Include="headerFolder\textUtility\Scenario\ScenarioValidator.h">
+      <Filter>ヘッダーファイル\textUtility\Scenario</Filter>
+    </ClInclude>
+    <ClInclude Include="headerFolder\mainHeader\scene\sceneMainGame.h">
+      <Filter>ヘッダーファイル\sceneHeader</Filter>
+    </ClInclude>
+    <ClInclude Include="headerFolder\mainHeader\scene\sceneTitle.h">
+      <Filter>ヘッダーファイル\sceneHeader</Filter>
+    </ClInclude>
+    <ClInclude Include="headerFolder\System\MainApplication.h">
+      <Filter>ヘッダーファイル\System</Filter>
+    </ClInclude>
+    <ClInclude Include="headerFolder\System\FPSController.h">
+      <Filter>ヘッダーファイル\System</Filter>
+    </ClInclude>
+    <ClInclude Include="headerFolder\System\main.h">
+      <Filter>ヘッダーファイル\System</Filter>
+    </ClInclude>
+    <ClInclude Include="headerFolder\System\TitleVersion.h">
+      <Filter>ヘッダーファイル\System</Filter>
+    </ClInclude>
+    <ClInclude Include="headerFolder\System\NonCopyable.h">
+      <Filter>ヘッダーファイル\System</Filter>
+    </ClInclude>
+    <ClInclude Include="headerFolder\mainHeader\PlayerActor.h">
+      <Filter>ヘッダーファイル\GameHeader</Filter>
+    </ClInclude>
+    <ClInclude Include="headerFolder\System\Collision.h">
+      <Filter>ヘッダーファイル\System</Filter>
+    </ClInclude>
+    <ClInclude Include="headerFolder\mainHeader\TerrainCollider.h">
+      <Filter>ヘッダーファイル\GameHeader</Filter>
+    </ClInclude>
+    <ClInclude Include="headerFolder\mainHeader\Editor\EditorCoordinateConverter.h">
+      <Filter>ヘッダーファイル\GameHeader\Editor</Filter>
+    </ClInclude>
+    <ClInclude Include="headerFolder\mainHeader\Editor\GridSystem.h">
+      <Filter>ヘッダーファイル\GameHeader\Editor</Filter>
+    </ClInclude>
+    <ClInclude Include="headerFolder\mainHeader\Editor\EditorHelpTable.h">
+      <Filter>ヘッダーファイル\GameHeader\Editor</Filter>
+    </ClInclude>
+    <ClInclude Include="headerFolder\mainHeader\scene\sceneEditor.h">
+      <Filter>ヘッダーファイル\sceneHeader</Filter>
+    </ClInclude>
+    <ClInclude Include="headerFolder\mainHeader\BlockData.h">
+      <Filter>ヘッダーファイル\GameHeader</Filter>
+    </ClInclude>
+    <ClInclude Include="headerFolder\System\cls_Camera.h">
+      <Filter>ヘッダーファイル\System</Filter>
+    </ClInclude>
+    <ClInclude Include="headerFolder\System\constantFile.h">
+      <Filter>ヘッダーファイル\System</Filter>
+    </ClInclude>
+    <ClInclude Include="headerFolder\System\BackGoundPreset.h">
+      <Filter>ヘッダーファイル\System</Filter>
+    </ClInclude>
+    <ClInclude Include="headerFolder\System\UIAreaGuard.h">
+      <Filter>ヘッダーファイル\System</Filter>
+    </ClInclude>
+    <ClInclude Include="headerFolder\mainHeader\FileLoad.h">
+      <Filter>ヘッダーファイル\GameHeader</Filter>
+    </ClInclude>
+    <ClInclude Include="headerFolder\System\ConsoleLogger.h">
+      <Filter>ヘッダーファイル\System</Filter>
+    </ClInclude>
+    <ClInclude Include="headerFolder\System\PsdReader.h">
+      <Filter>ヘッダーファイル\System</Filter>
+    </ClInclude>
+    <ClInclude Include="headerFolder\System\DebugFaultInjection.h">
+      <Filter>ヘッダーファイル\System</Filter>
+    </ClInclude>
+    <ClInclude Include="headerFolder\System\UndoManager.h">
+      <Filter>ヘッダーファイル\System</Filter>
+    </ClInclude>
+    <ClInclude Include="headerFolder\mainHeader\ComboData.h">
+      <Filter>ヘッダーファイル\GameHeader</Filter>
+    </ClInclude>
+    <ClInclude Include="headerFolder\mainHeader\StepTimeline.h">
+      <Filter>ヘッダーファイル\GameHeader</Filter>
+    </ClInclude>
+    <ClInclude Include="headerFolder\System\HitboxCollision.h">
+      <Filter>ヘッダーファイル\System</Filter>
+    </ClInclude>
+    <ClInclude Include="headerFolder\mainHeader\EnemyActor.h">
+      <Filter>ヘッダーファイル\GameHeader</Filter>
+    </ClInclude>
+    <ClInclude Include="headerFolder\System\TuningRegistry.h">
+      <Filter>ヘッダーファイル\System</Filter>
+    </ClInclude>
+    <ClInclude Include="headerFolder\mainHeader\TuningParamRegistration.h">
+      <Filter>ヘッダーファイル\GameHeader</Filter>
+    </ClInclude>
+    <ClInclude Include="headerFolder\mainHeader\TuningEditorWindow.h">
+      <Filter>ヘッダーファイル\GameHeader</Filter>
+    </ClInclude>
+    <ClInclude Include="headerFolder\mainHeader\StageBark.h">
+      <Filter>ヘッダーファイル\GameHeader</Filter>
+    </ClInclude>
+    <ClInclude Include="headerFolder\mainHeader\StageObjective.h">
+      <Filter>ヘッダーファイル\GameHeader</Filter>
+    </ClInclude>
+    <ClInclude Include="headerFolder\mainHeader\StageObjectiveDisplay.h">
+      <Filter>ヘッダーファイル\GameHeader</Filter>
+    </ClInclude>
+    <ClInclude Include="headerFolder\mainHeader\CharaColor.h">
+      <Filter>ヘッダーファイル\GameHeader</Filter>
+    </ClInclude>
+    <ClInclude Include="headerFolder\mainHeader\TalkHud.h">
+      <Filter>ヘッダーファイル\GameHeader</Filter>
+    </ClInclude>
+    <ClInclude Include="headerFolder\mainHeader\StageTalkOverlay.h">
+      <Filter>ヘッダーファイル\GameHeader</Filter>
+    </ClInclude>
+    <ClInclude Include="headerFolder\mainHeader\StageTalkMarker.h">
+      <Filter>ヘッダーファイル\GameHeader</Filter>
+    </ClInclude>
+    <ClInclude Include="headerFolder\mainHeader\TalkMarkerPanel.h">
+      <Filter>ヘッダーファイル\GameHeader</Filter>
+    </ClInclude>
+    <ClInclude Include="headerFolder\mainHeader\ActionTuning.h">
+      <Filter>ヘッダーファイル\GameHeader</Filter>
+    </ClInclude>
+    <ClInclude Include="headerFolder\mainHeader\HitStopController.h">
+      <Filter>ヘッダーファイル\GameHeader</Filter>
+    </ClInclude>
+    <ClInclude Include="headerFolder\mainHeader\GameHelpTable.h">
+      <Filter>ヘッダーファイル\GameHeader</Filter>
+    </ClInclude>
+    <ClInclude Include="headerFolder\mainHeader\LaunchData.h">
+      <Filter>ヘッダーファイル\GameHeader</Filter>
+    </ClInclude>
+    <ClInclude Include="headerFolder\mainHeader\LayerTransition.h">
+      <Filter>ヘッダーファイル\GameHeader</Filter>
+    </ClInclude>
+    <ClInclude Include="headerFolder\mainHeader\ActionCooldown.h">
+      <Filter>ヘッダーファイル\GameHeader</Filter>
+    </ClInclude>
+    <ClInclude Include="headerFolder\mainHeader\OugiGauge.h">
+      <Filter>ヘッダーファイル\GameHeader</Filter>
+    </ClInclude>
+    <ClInclude Include="headerFolder\mainHeader\PlayerActionKind.h">
+      <Filter>ヘッダーファイル\GameHeader</Filter>
+    </ClInclude>
+    <ClInclude Include="headerFolder\mainHeader\PlayerVisualState.h">
+      <Filter>ヘッダーファイル\GameHeader</Filter>
+    </ClInclude>
+    <ClInclude Include="headerFolder\mainHeader\Effect\EffectTypes.h">
+      <Filter>ヘッダーファイル\GameHeader\Effect</Filter>
+    </ClInclude>
+    <ClInclude Include="headerFolder\mainHeader\Effect\EffectCommand.h">
+      <Filter>ヘッダーファイル\GameHeader\Effect</Filter>
+    </ClInclude>
+    <ClInclude Include="headerFolder\mainHeader\Effect\EffectTable.h">
+      <Filter>ヘッダーファイル\GameHeader\Effect</Filter>
+    </ClInclude>
+    <ClInclude Include="headerFolder\mainHeader\Effect\EffectPlayer.h">
+      <Filter>ヘッダーファイル\GameHeader\Effect</Filter>
+    </ClInclude>
+    <ClInclude Include="headerFolder\mainHeader\Effect\TemporaryMarkDrawer.h">
+      <Filter>ヘッダーファイル\GameHeader\Effect</Filter>
+    </ClInclude>
+    <ClInclude Include="headerFolder\mainHeader\EnemyTypeDefinition.h">
+      <Filter>ヘッダーファイル\GameHeader</Filter>
+    </ClInclude>
+    <ClInclude Include="headerFolder\mainHeader\HitInfo.h">
+      <Filter>ヘッダーファイル\GameHeader</Filter>
+    </ClInclude>
+    <ClInclude Include="headerFolder\mainHeader\PlacedObject.h">
+      <Filter>ヘッダーファイル\GameHeader</Filter>
+    </ClInclude>
+    <ClInclude Include="headerFolder\mainHeader\EnemyPlacementData.h">
+      <Filter>ヘッダーファイル\GameHeader</Filter>
+    </ClInclude>
+    <ClInclude Include="headerFolder\mainHeader\StageSettings.h">
+      <Filter>ヘッダーファイル\GameHeader</Filter>
+    </ClInclude>
+    <ClInclude Include="headerFolder\mainHeader\ClearCondition.h">
+      <Filter>ヘッダーファイル\GameHeader</Filter>
+    </ClInclude>
+    <ClInclude Include="headerFolder\System\ExternalImageFinder.h">
+      <Filter>ヘッダーファイル\System</Filter>
+    </ClInclude>
+    <ClInclude Include="headerFolder\System\ExternalTextureManager.h">
+      <Filter>ヘッダーファイル\System</Filter>
+    </ClInclude>
+    <ClInclude Include="headerFolder\System\StageJsonConverter.h">
+      <Filter>ヘッダーファイル\System</Filter>
+    </ClInclude>
+    <ClInclude Include="headerFolder\mainHeader\AssetMetaData.h">
+      <Filter>ヘッダーファイル\GameHeader</Filter>
+    </ClInclude>
+    <ClInclude Include="headerFolder\mainHeader\AssetColliderCalculator.h">
+      <Filter>ヘッダーファイル\GameHeader</Filter>
+    </ClInclude>
+    <ClInclude Include="headerFolder\mainHeader\Projectile.h">
+      <Filter>ヘッダーファイル\GameHeader</Filter>
+    </ClInclude>
+    <ClInclude Include="headerFolder\mainHeader\ProjectileManager.h">
+      <Filter>ヘッダーファイル\GameHeader</Filter>
+    </ClInclude>
+    <ClInclude Include="headerFolder\mainHeader\StageData.h">
+      <Filter>ヘッダーファイル\GameHeader</Filter>
+    </ClInclude>
+    <ClInclude Include="headerFolder\mainHeader\scene\sceneResult.h">
+      <Filter>ヘッダーファイル\sceneHeader</Filter>
+    </ClInclude>
+    <ClInclude Include="headerFolder\mainHeader\PlacementPalette.h">
+      <Filter>ヘッダーファイル\GameHeader</Filter>
+    </ClInclude>
+    <ClInclude Include="headerFolder\mainHeader\EditorAssetPalette.h">
+      <Filter>ヘッダーファイル\GameHeader</Filter>
+    </ClInclude>
+    <ClInclude Include="headerFolder\mainHeader\BlockShape.h">
+      <Filter>ヘッダーファイル\GameHeader</Filter>
+    </ClInclude>
+    <ClInclude Include="headerFolder\mainHeader\PaletteAssetTable.h">
+      <Filter>ヘッダーファイル\GameHeader</Filter>
+    </ClInclude>
+    <ClInclude Include="headerFolder\mainHeader\GimmickData.h">
+      <Filter>ヘッダーファイル\GameHeader</Filter>
+    </ClInclude>
+    <ClInclude Include="headerFolder\System\ToastNotification.h">
+      <Filter>ヘッダーファイル\System</Filter>
+    </ClInclude>
+    <ClInclude Include="headerFolder\mainHeader\CharacterPlayableData.h">
+      <Filter>ヘッダーファイル\GameHeader</Filter>
+    </ClInclude>
+    <ClInclude Include="headerFolder\mainHeader\AnimationData.h">
+      <Filter>ヘッダーファイル\GameHeader</Filter>
+    </ClInclude>
+    <ClInclude Include="headerFolder\mainHeader\PlayableCharacter.h">
+      <Filter>ヘッダーファイル\GameHeader</Filter>
+    </ClInclude>
+    <ClInclude Include="headerFolder\System\cls_TerrainCube.h">
+      <Filter>ヘッダーファイル\System</Filter>
+    </ClInclude>
+    <ClInclude Include="headerFolder\System\cls_CubeWireframe.h">
+      <Filter>ヘッダーファイル\System</Filter>
+    </ClInclude>
+    <ClInclude Include="headerFolder\System\ShadowLight.h">
+      <Filter>ヘッダーファイル\System</Filter>
+    </ClInclude>
+    <ClInclude Include="headerFolder\System\ToolUi.h">
+      <Filter>ヘッダーファイル\System</Filter>
+    </ClInclude>
+    <ClInclude Include="headerFolder\System\cls_SkyDome.h">
+      <Filter>ヘッダーファイル\System</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="ソースファイル">
+      <UniqueIdentifier>{a3650f50-0db0-4fc1-a4a0-30991f5de77a}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;c++;cppm;ixx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="ヘッダーファイル">
+      <UniqueIdentifier>{0bc16999-fa05-43db-98ee-8f4516271bda}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx;h++;hm;inl;inc;ipp;xsd</Extensions>
+    </Filter>
+    <Filter Include="asset">
+      <UniqueIdentifier>{95a5c303-4e54-4195-acca-b735dee80ede}</UniqueIdentifier>
+      <Extensions>png;jpg;bin;wav;bmp;</Extensions>
+    </Filter>
+    <Filter Include="リソースファイル">
+      <UniqueIdentifier>{8259c94c-75d6-49d7-9688-8a4531e925b9}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;dlg;rc2;rct;rgs;gif;jpeg;jpe;resx;tiff;tif;mfcribbon-ms</Extensions>
+    </Filter>
+    <Filter Include="ヘッダーファイル\System">
+      <UniqueIdentifier>{a60a50a9-1996-4082-8c04-bf40102b416b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ソースファイル\sceneCPP">
+      <UniqueIdentifier>{4450901a-3444-4680-85c1-56edf6b8f2cb}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ヘッダーファイル\sceneHeader">
+      <UniqueIdentifier>{5d68719e-6af6-454f-9c12-e1df24b0485e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ソースファイル\System">
+      <UniqueIdentifier>{99fbffb1-1d29-42bc-a468-ad63b8670088}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ソースファイル\GameCPP">
+      <UniqueIdentifier>{fb3a0333-1e2e-4b9e-8c90-6a61a45ee8dd}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ヘッダーファイル\GameHeader">
+      <UniqueIdentifier>{79163c03-b3e0-4c2c-9adf-d5640c115aac}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ソースファイル\GameCPP\Editor">
+      <UniqueIdentifier>{3368c905-fed9-4066-8733-7f264e26f8b2}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ヘッダーファイル\GameHeader\Editor">
+      <UniqueIdentifier>{13a9dbd7-8a39-47e2-b32b-b765f68be720}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ソースファイル\GameCPP\Effect">
+      <UniqueIdentifier>{6b0f2d1e-3c4a-4e57-9a2b-5d8c7e1f0a31}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ヘッダーファイル\GameHeader\Effect">
+      <UniqueIdentifier>{a4e3c2b1-7d6f-4a58-8b9c-0e1f2d3c4b52}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="External">
+      <UniqueIdentifier>{29dc1d4b-999a-4bdb-84bc-7b0e6b7d3de3}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="External\imgui">
+      <UniqueIdentifier>{004b507d-d081-44d4-89fa-707b79a35b92}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ヘッダーファイル\textUtility">
+      <UniqueIdentifier>{5b1f2a10-7c3e-4d21-9a6b-1e0f3c4d5a01}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ヘッダーファイル\textUtility\Scenario">
+      <UniqueIdentifier>{5b1f2a10-7c3e-4d21-9a6b-1e0f3c4d5a02}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ソースファイル\textUtility">
+      <UniqueIdentifier>{5b1f2a10-7c3e-4d21-9a6b-1e0f3c4d5a03}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ソースファイル\textUtility\Scenario">
+      <UniqueIdentifier>{5b1f2a10-7c3e-4d21-9a6b-1e0f3c4d5a04}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="シェーダーファイル">
+      <UniqueIdentifier>{a2097c94-6a5e-40f5-8d6a-8f1142fa529f}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <FxCompile Include="ShadersSrc\PixelShader.hlsl">
+      <Filter>シェーダーファイル</Filter>
+    </FxCompile>
+    <FxCompile Include="ShadersSrc\VertexShader.hlsl">
+      <Filter>シェーダーファイル</Filter>
+    </FxCompile>
+    <FxCompile Include="ShadersSrc\PixelShader_AlphaTest.hlsl">
+      <Filter>シェーダーファイル</Filter>
+    </FxCompile>
+    <FxCompile Include="ShadersSrc\PixelShader_SeeThroughOutside.hlsl">
+      <Filter>シェーダーファイル</Filter>
+    </FxCompile>
+    <FxCompile Include="ShadersSrc\PixelShader_SeeThroughOutsideAlphaTest.hlsl">
+      <Filter>シェーダーファイル</Filter>
+    </FxCompile>
+    <FxCompile Include="ShadersSrc\PixelShader_SeeThroughInside.hlsl">
+      <Filter>シェーダーファイル</Filter>
+    </FxCompile>
+    <None Include="ShadersSrc\SeeThroughCommon.hlsli">
+      <Filter>シェーダーファイル</Filter>
+    </None>
+    <None Include="ShadersSrc\ShadowCommon.hlsli">
+      <Filter>シェーダーファイル</Filter>
+    </None>
+    <FxCompile Include="ShadersSrc\PixelShader_ShadowWrite.hlsl">
+      <Filter>シェーダーファイル</Filter>
+    </FxCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="cppFolder\System\cls_Input.cpp">
+      <Filter>ソースファイル\System</Filter>
+    </ClCompile>
+    <ClCompile Include="cppFolder\System\cls_Object.cpp">
+      <Filter>ソースファイル\System</Filter>
+    </ClCompile>
+    <ClCompile Include="cppFolder\System\cls_sound.cpp">
+      <Filter>ソースファイル\System</Filter>
+    </ClCompile>
+    <ClCompile Include="cppFolder\System\SoundBank.cpp">
+      <Filter>ソースファイル\System</Filter>
+    </ClCompile>
+    <ClCompile Include="cppFolder\System\main.cpp">
+      <Filter>ソースファイル\System</Filter>
+    </ClCompile>
+    <ClCompile Include="cppFolder\System\Renderer.cpp">
+      <Filter>ソースファイル\System</Filter>
+    </ClCompile>
+    <ClCompile Include="cppFolder\System\Texture.cpp">
+      <Filter>ソースファイル\System</Filter>
+    </ClCompile>
+    <ClCompile Include="cppFolder\System\Vector.cpp">
+      <Filter>ソースファイル\System</Filter>
+    </ClCompile>
+    <ClCompile Include="cppFolder\mainCpp\Character.cpp">
+      <Filter>ソースファイル\GameCPP</Filter>
+    </ClCompile>
+    <ClCompile Include="cppFolder\mainCpp\TitleWalker.cpp">
+      <Filter>ソースファイル\GameCPP</Filter>
+    </ClCompile>
+    <ClCompile Include="cppFolder\mainCpp\TitleGif.cpp">
+      <Filter>ソースファイル\GameCPP</Filter>
+    </ClCompile>
+    <ClCompile Include="cppFolder\mainCpp\FileLoad.cpp">
+      <Filter>ソースファイル\GameCPP</Filter>
+    </ClCompile>
+    <ClCompile Include="cppFolder\mainCpp\Game.cpp">
+      <Filter>ソースファイル\GameCPP</Filter>
+    </ClCompile>
+    <ClCompile Include="cppFolder\mainCpp\ItemBtnDataList.cpp">
+      <Filter>ソースファイル\GameCPP</Filter>
+    </ClCompile>
+    <ClCompile Include="cppFolder\mainCpp\RootGameData.cpp">
+      <Filter>ソースファイル\GameCPP</Filter>
+    </ClCompile>
+    <ClCompile Include="cppFolder\mainCpp\TalkController.cpp">
+      <Filter>ソースファイル\GameCPP</Filter>
+    </ClCompile>
+    <ClCompile Include="cppFolder\mainCpp\StoryFlow.cpp">
+      <Filter>ソースファイル\GameCPP</Filter>
+    </ClCompile>
+    <ClCompile Include="cppFolder\mainCpp\TalkStageView.cpp">
+      <Filter>ソースファイル\GameCPP</Filter>
+    </ClCompile>
+    <ClCompile Include="cppFolder\mainCpp\BoneSkeleton.cpp">
+      <Filter>ソースファイル\GameCPP</Filter>
+    </ClCompile>
+    <ClCompile Include="cppFolder\mainCpp\BoneMotion.cpp">
+      <Filter>ソースファイル\GameCPP</Filter>
+    </ClCompile>
+    <ClCompile Include="cppFolder\mainCpp\BoneAnimEditorWindow.cpp">
+      <Filter>ソースファイル\GameCPP</Filter>
+    </ClCompile>
+    <ClCompile Include="cppFolder\textUtility\ChoiceView.cpp">
+      <Filter>ソースファイル\textUtility</Filter>
+    </ClCompile>
+    <ClCompile Include="cppFolder\textUtility\DialogueView.cpp">
+      <Filter>ソースファイル\textUtility</Filter>
+    </ClCompile>
+    <ClCompile Include="cppFolder\textUtility\LogView.cpp">
+      <Filter>ソースファイル\textUtility</Filter>
+    </ClCompile>
+    <ClCompile Include="cppFolder\textUtility\TextBlock.cpp">
+      <Filter>ソースファイル\textUtility</Filter>
+    </ClCompile>
+    <ClCompile Include="cppFolder\textUtility\UiRenderer.cpp">
+      <Filter>ソースファイル\textUtility</Filter>
+    </ClCompile>
+    <ClCompile Include="cppFolder\textUtility\UiScale.cpp">
+      <Filter>ソースファイル\textUtility</Filter>
+    </ClCompile>
+    <ClCompile Include="cppFolder\textUtility\UiSystem.cpp">
+      <Filter>ソースファイル\textUtility</Filter>
+    </ClCompile>
+    <ClCompile Include="cppFolder\textUtility\UtfConvert.cpp">
+      <Filter>ソースファイル\textUtility</Filter>
+    </ClCompile>
+    <ClCompile Include="cppFolder\textUtility\Scenario\NovelFlagSystem.cpp">
+      <Filter>ソースファイル\textUtility\Scenario</Filter>
+    </ClCompile>
+    <ClCompile Include="cppFolder\textUtility\Scenario\NovelLoader.cpp">
+      <Filter>ソースファイル\textUtility\Scenario</Filter>
+    </ClCompile>
+    <ClCompile Include="cppFolder\textUtility\Scenario\ScenarioBinaryLoader.cpp">
+      <Filter>ソースファイル\textUtility\Scenario</Filter>
+    </ClCompile>
+    <ClCompile Include="cppFolder\textUtility\Scenario\ScenarioCompiler.cpp">
+      <Filter>ソースファイル\textUtility\Scenario</Filter>
+    </ClCompile>
+    <ClCompile Include="cppFolder\textUtility\Scenario\ScenarioRunner.cpp">
+      <Filter>ソースファイル\textUtility\Scenario</Filter>
+    </ClCompile>
+    <ClCompile Include="cppFolder\textUtility\Scenario\ScenarioValidator.cpp">
+      <Filter>ソースファイル\textUtility\Scenario</Filter>
+    </ClCompile>
+    <ClCompile Include="cppFolder\mainCpp\sceneManager.cpp">
+      <Filter>ソースファイル\GameCPP</Filter>
+    </ClCompile>
+    <ClCompile Include="cppFolder\mainCpp\scene\sceneCharaList.cpp">
+      <Filter>ソースファイル\sceneCPP</Filter>
+    </ClCompile>
+    <ClCompile Include="cppFolder\mainCpp\scene\sceneItemTalk.cpp">
+      <Filter>ソースファイル\sceneCPP</Filter>
+    </ClCompile>
+    <ClCompile Include="cppFolder\mainCpp\scene\sceneStoryMap.cpp">
+      <Filter>ソースファイル\sceneCPP</Filter>
+    </ClCompile>
+    <ClCompile Include="cppFolder\mainCpp\scene\sceneBoneAnim.cpp">
+      <Filter>ソースファイル\sceneCPP</Filter>
+    </ClCompile>
+    <ClCompile Include="cppFolder\mainCpp\scene\sceneStoryEditor.cpp">
+      <Filter>ソースファイル\sceneCPP</Filter>
+    </ClCompile>
+    <ClCompile Include="cppFolder\mainCpp\scene\sceneCharaSelect.cpp">
+      <Filter>ソースファイル\sceneCPP</Filter>
+    </ClCompile>
+    <ClCompile Include="cppFolder\mainCpp\StoryParty.cpp">
+      <Filter>ソースファイル\GameCPP</Filter>
+    </ClCompile>
+    <ClCompile Include="cppFolder\mainCpp\scene\sceneStoryEditor_Map.cpp">
+      <Filter>ソースファイル\sceneCPP</Filter>
+    </ClCompile>
+    <ClCompile Include="cppFolder\mainCpp\scene\sceneMainGame.cpp">
+      <Filter>ソースファイル\sceneCPP</Filter>
+    </ClCompile>
+    <ClCompile Include="cppFolder\mainCpp\scene\sceneTitle.cpp">
+      <Filter>ソースファイル\sceneCPP</Filter>
+    </ClCompile>
+    <ClCompile Include="cppFolder\System\MainApplication.cpp">
+      <Filter>ソースファイル\System</Filter>
+    </ClCompile>
+    <ClCompile Include="cppFolder\mainCpp\PlayerActor.cpp">
+      <Filter>ソースファイル\GameCPP</Filter>
+    </ClCompile>
+    <ClCompile Include="cppFolder\mainCpp\TerrainCollider.cpp">
+      <Filter>ソースファイル\GameCPP</Filter>
+    </ClCompile>
+    <ClCompile Include="cppFolder\mainCpp\Editor\EditorCoordinateConverter.cpp">
+      <Filter>ソースファイル\GameCPP\Editor</Filter>
+    </ClCompile>
+    <ClCompile Include="cppFolder\mainCpp\Editor\GridSystem.cpp">
+      <Filter>ソースファイル\GameCPP\Editor</Filter>
+    </ClCompile>
+    <ClCompile Include="cppFolder\mainCpp\Editor\EditorHelpTable.cpp">
+      <Filter>ソースファイル\GameCPP\Editor</Filter>
+    </ClCompile>
+    <ClCompile Include="cppFolder\mainCpp\scene\sceneEditor.cpp">
+      <Filter>ソースファイル\sceneCPP</Filter>
+    </ClCompile>
+    <ClCompile Include="cppFolder\mainCpp\BlockData.cpp">
+      <Filter>ソースファイル\GameCPP</Filter>
+    </ClCompile>
+    <ClCompile Include="cppFolder\System\cls_Camera.cpp">
+      <Filter>ソースファイル\System</Filter>
+    </ClCompile>
+    <ClCompile Include="cppFolder\System\BackGoundPreset.cpp">
+      <Filter>ソースファイル\System</Filter>
+    </ClCompile>
+    <ClCompile Include="cppFolder\System\UIAreaGuard.cpp">
+      <Filter>ソースファイル\System</Filter>
+    </ClCompile>
+    <ClCompile Include="cppFolder\System\ConsoleLogger.cpp">
+      <Filter>ソースファイル\System</Filter>
+    </ClCompile>
+    <ClCompile Include="cppFolder\System\PsdReader.cpp">
+      <Filter>ソースファイル\System</Filter>
+    </ClCompile>
+    <ClCompile Include="cppFolder\mainCpp\ComboData.cpp">
+      <Filter>ソースファイル\GameCPP</Filter>
+    </ClCompile>
+    <ClCompile Include="cppFolder\mainCpp\StepTimeline.cpp">
+      <Filter>ソースファイル\GameCPP</Filter>
+    </ClCompile>
+    <ClCompile Include="cppFolder\System\HitboxCollision.cpp">
+      <Filter>ソースファイル\System</Filter>
+    </ClCompile>
+    <ClCompile Include="cppFolder\mainCpp\EnemyActor.cpp">
+      <Filter>ソースファイル\GameCPP</Filter>
+    </ClCompile>
+    <ClCompile Include="cppFolder\System\TuningRegistry.cpp">
+      <Filter>ソースファイル\System</Filter>
+    </ClCompile>
+    <ClCompile Include="cppFolder\mainCpp\TuningParamRegistration.cpp">
+      <Filter>ソースファイル\GameCPP</Filter>
+    </ClCompile>
+    <ClCompile Include="cppFolder\mainCpp\TuningEditorWindow.cpp">
+      <Filter>ソースファイル\GameCPP</Filter>
+    </ClCompile>
+    <ClCompile Include="cppFolder\mainCpp\StageBark.cpp">
+      <Filter>ソースファイル\GameCPP</Filter>
+    </ClCompile>
+    <ClCompile Include="cppFolder\mainCpp\StageObjective.cpp">
+      <Filter>ソースファイル\GameCPP</Filter>
+    </ClCompile>
+    <ClCompile Include="cppFolder\mainCpp\StageObjectiveDisplay.cpp">
+      <Filter>ソースファイル\GameCPP</Filter>
+    </ClCompile>
+    <ClCompile Include="cppFolder\mainCpp\CharaColor.cpp">
+      <Filter>ソースファイル\GameCPP</Filter>
+    </ClCompile>
+    <ClCompile Include="cppFolder\mainCpp\TalkHud.cpp">
+      <Filter>ソースファイル\GameCPP</Filter>
+    </ClCompile>
+    <ClCompile Include="cppFolder\mainCpp\StageTalkOverlay.cpp">
+      <Filter>ソースファイル\GameCPP</Filter>
+    </ClCompile>
+    <ClCompile Include="cppFolder\mainCpp\StageTalkMarker.cpp">
+      <Filter>ソースファイル\GameCPP</Filter>
+    </ClCompile>
+    <ClCompile Include="cppFolder\mainCpp\TalkMarkerPanel.cpp">
+      <Filter>ソースファイル\GameCPP</Filter>
+    </ClCompile>
+    <ClCompile Include="cppFolder\mainCpp\HitStopController.cpp">
+      <Filter>ソースファイル\GameCPP</Filter>
+    </ClCompile>
+    <ClCompile Include="cppFolder\mainCpp\GameHelpTable.cpp">
+      <Filter>ソースファイル\GameCPP</Filter>
+    </ClCompile>
+    <ClCompile Include="cppFolder\mainCpp\LayerTransition.cpp">
+      <Filter>ソースファイル\GameCPP</Filter>
+    </ClCompile>
+    <ClCompile Include="cppFolder\mainCpp\OugiGauge.cpp">
+      <Filter>ソースファイル\GameCPP</Filter>
+    </ClCompile>
+    <ClCompile Include="cppFolder\mainCpp\Effect\EffectCommand.cpp">
+      <Filter>ソースファイル\GameCPP\Effect</Filter>
+    </ClCompile>
+    <ClCompile Include="cppFolder\mainCpp\Effect\EffectTable.cpp">
+      <Filter>ソースファイル\GameCPP\Effect</Filter>
+    </ClCompile>
+    <ClCompile Include="cppFolder\mainCpp\Effect\EffectPlayer.cpp">
+      <Filter>ソースファイル\GameCPP\Effect</Filter>
+    </ClCompile>
+    <ClCompile Include="cppFolder\mainCpp\Effect\TemporaryMarkDrawer.cpp">
+      <Filter>ソースファイル\GameCPP\Effect</Filter>
+    </ClCompile>
+    <ClCompile Include="cppFolder\System\ExternalImageFinder.cpp">
+      <Filter>ソースファイル\System</Filter>
+    </ClCompile>
+    <ClCompile Include="cppFolder\System\ExternalTextureManager.cpp">
+      <Filter>ソースファイル\System</Filter>
+    </ClCompile>
+    <ClCompile Include="cppFolder\System\StageJsonConverter.cpp">
+      <Filter>ソースファイル\System</Filter>
+    </ClCompile>
+    <ClCompile Include="cppFolder\mainCpp\AssetMetaData.cpp">
+      <Filter>ソースファイル\GameCPP</Filter>
+    </ClCompile>
+    <ClCompile Include="cppFolder\mainCpp\AssetColliderCalculator.cpp">
+      <Filter>ソースファイル\GameCPP</Filter>
+    </ClCompile>
+    <ClCompile Include="cppFolder\mainCpp\ProjectileManager.cpp">
+      <Filter>ソースファイル\GameCPP</Filter>
+    </ClCompile>
+    <ClCompile Include="cppFolder\mainCpp\StageData.cpp">
+      <Filter>ソースファイル\GameCPP</Filter>
+    </ClCompile>
+    <ClCompile Include="..\External\include\imgui\imgui.cpp">
+      <Filter>External\imgui</Filter>
+    </ClCompile>
+    <ClCompile Include="..\External\include\imgui\imgui_draw.cpp">
+      <Filter>External\imgui</Filter>
+    </ClCompile>
+    <ClCompile Include="..\External\include\imgui\imgui_impl_dx11.cpp">
+      <Filter>External\imgui</Filter>
+    </ClCompile>
+    <ClCompile Include="..\External\include\imgui\imgui_impl_win32.cpp">
+      <Filter>External\imgui</Filter>
+    </ClCompile>
+    <ClCompile Include="..\External\include\imgui\imgui_tables.cpp">
+      <Filter>External\imgui</Filter>
+    </ClCompile>
+    <ClCompile Include="..\External\include\imgui\imgui_widgets.cpp">
+      <Filter>External\imgui</Filter>
+    </ClCompile>
+    <ClCompile Include="cppFolder\mainCpp\scene\sceneResult.cpp">
+      <Filter>ソースファイル\sceneCPP</Filter>
+    </ClCompile>
+    <ClCompile Include="cppFolder\mainCpp\PlacementPalette.cpp">
+      <Filter>ソースファイル\GameCPP</Filter>
+    </ClCompile>
+    <ClCompile Include="cppFolder\mainCpp\EditorAssetPalette.cpp">
+      <Filter>ソースファイル\GameCPP</Filter>
+    </ClCompile>
+    <ClCompile Include="cppFolder\mainCpp\BlockShape.cpp">
+      <Filter>ソースファイル\GameCPP</Filter>
+    </ClCompile>
+    <ClCompile Include="cppFolder\mainCpp\PaletteAssetTable.cpp">
+      <Filter>ソースファイル\GameCPP</Filter>
+    </ClCompile>
+    <ClCompile Include="cppFolder\mainCpp\GimmickData.cpp">
+      <Filter>ソースファイル\GameCPP</Filter>
+    </ClCompile>
+    <ClCompile Include="cppFolder\mainCpp\EnemyPlacementData.cpp">
+      <Filter>ソースファイル\GameCPP</Filter>
+    </ClCompile>
+    <ClCompile Include="cppFolder\mainCpp\StageSettings.cpp">
+      <Filter>ソースファイル\GameCPP</Filter>
+    </ClCompile>
+    <ClCompile Include="cppFolder\mainCpp\ClearCondition.cpp">
+      <Filter>ソースファイル\GameCPP</Filter>
+    </ClCompile>
+    <ClCompile Include="cppFolder\System\ToastNotification.cpp">
+      <Filter>ソースファイル\System</Filter>
+    </ClCompile>
+    <ClCompile Include="cppFolder\mainCpp\AnimationFile.cpp">
+      <Filter>ソースファイル\GameCPP</Filter>
+    </ClCompile>
+    <ClCompile Include="cppFolder\mainCpp\PlayableCharacter.cpp">
+      <Filter>ソースファイル\GameCPP</Filter>
+    </ClCompile>
+    <ClCompile Include="cppFolder\mainCpp\CharacterPlayableData.cpp">
+      <Filter>ソースファイル\GameCPP</Filter>
+    </ClCompile>
+    <ClCompile Include="cppFolder\System\cls_TerrainCube.cpp">
+      <Filter>ソースファイル\System</Filter>
+    </ClCompile>
+    <ClCompile Include="cppFolder\System\cls_CubeWireframe.cpp">
+      <Filter>ソースファイル\System</Filter>
+    </ClCompile>
+    <ClCompile Include="cppFolder\System\ShadowLight.cpp">
+      <Filter>ソースファイル\System</Filter>
+    </ClCompile>
+    <ClCompile Include="cppFolder\System\ToolUi.cpp">
+      <Filter>ソースファイル\System</Filter>
+    </ClCompile>
+    <ClCompile Include="cppFolder\System\cls_SkyDome.cpp">
+      <Filter>ソースファイル\System</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="Frontiore.rc">
+      <Filter>リソースファイル</Filter>
+    </ResourceCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <Image Include="asset\image\ui\iconFiles\00_LafioaraysOriginal.ico">
+      <Filter>リソースファイル</Filter>
+    </Image>
+  </ItemGroup>
+</Project>

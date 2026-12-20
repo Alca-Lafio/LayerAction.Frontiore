@@ -1,0 +1,8 @@
+{
+    "version": 1,
+    "scenario": "Bark_CAESIUS_Ougi",
+    "nodes":
+    [
+        { "id": 1, "type": "Dialogue", "comment": "【仮の台詞】本人が書き直す（必殺技を出した瞬間）", "speaker": "CAESIUS", "body": "これで決める！", "next": -1 }
+    ]
+}

@@ -1,0 +1,379 @@
+{
+  "version": 1,
+  "motions": [
+    {
+      "action": "Idle",
+      "step": 0,
+      "loop": true,
+      "length": 80,
+      "bones": {
+        "arm_front": {
+          "rotate": [
+            {
+              "frame": 0,
+              "value": 0.0,
+              "curve": "easeInOut"
+            },
+            {
+              "frame": 40,
+              "value": 25.0,
+              "curve": "easeInOut"
+            },
+            {
+              "frame": 80,
+              "value": 0.0,
+              "curve": "linear"
+            }
+          ]
+        },
+        "head": {
+          "rotate": [
+            {
+              "frame": 0,
+              "value": 0.0,
+              "curve": "easeInOut"
+            },
+            {
+              "frame": 40,
+              "value": 8.0,
+              "curve": "easeInOut"
+            },
+            {
+              "frame": 80,
+              "value": 0.0,
+              "curve": "linear"
+            }
+          ]
+        },
+        "head4": {
+          "rotate": [
+            {
+              "frame": 0,
+              "value": 0.0,
+              "curve": "easeInOut"
+            },
+            {
+              "frame": 40,
+              "value": -15.0,
+              "curve": "easeInOut"
+            },
+            {
+              "frame": 80,
+              "value": 0.0,
+              "curve": "linear"
+            }
+          ]
+        },
+        "hip": {
+          "translate": [
+            {
+              "frame": 0,
+              "x": 0.0,
+              "y": 0.0,
+              "curve": "easeInOut"
+            },
+            {
+              "frame": 40,
+              "x": 0.0,
+              "y": -3.0,
+              "curve": "easeInOut"
+            },
+            {
+              "frame": 80,
+              "x": 0.0,
+              "y": 0.0,
+              "curve": "linear"
+            }
+          ]
+        }
+      },
+      "slots": {
+        "04-50_mouth": {
+          "attachment": [
+            {
+              "frame": 0,
+              "name": "04-50_mouth"
+            },
+            {
+              "frame": 50,
+              "name": ""
+            },
+            {
+              "frame": 60,
+              "name": "04-50_mouth"
+            }
+          ]
+        },
+        "08-30_weapon_front_L": {
+          "order": [
+            {
+              "frame": 20,
+              "index": 0
+            },
+            {
+              "frame": 60,
+              "index": 36
+            }
+          ]
+        }
+      }
+    },
+    {
+      "action": "Walk",
+      "step": 0,
+      "loop": true,
+      "length": 40,
+      "bones": {
+        "hip": {
+          "translate": [
+            {
+              "frame": 0,
+              "x": 0.0,
+              "y": 0.0,
+              "curve": "linear"
+            },
+            {
+              "frame": 10,
+              "x": 0.0,
+              "y": 2.0,
+              "curve": "linear"
+            },
+            {
+              "frame": 20,
+              "x": 0.0,
+              "y": 0.0,
+              "curve": "linear"
+            },
+            {
+              "frame": 30,
+              "x": 0.0,
+              "y": 2.0,
+              "curve": "linear"
+            },
+            {
+              "frame": 40,
+              "x": 0.0,
+              "y": 0.0,
+              "curve": "linear"
+            }
+          ]
+        },
+        "leg_back": {
+          "rotate": [
+            {
+              "frame": 0,
+              "value": -20.0,
+              "curve": "linear"
+            },
+            {
+              "frame": 20,
+              "value": 20.0,
+              "curve": "linear"
+            },
+            {
+              "frame": 40,
+              "value": -20.0,
+              "curve": "linear"
+            }
+          ]
+        },
+        "leg_front": {
+          "rotate": [
+            {
+              "frame": 0,
+              "value": 20.0,
+              "curve": "linear"
+            },
+            {
+              "frame": 20,
+              "value": -20.0,
+              "curve": "linear"
+            },
+            {
+              "frame": 40,
+              "value": 20.0,
+              "curve": "linear"
+            }
+          ]
+        }
+      },
+      "slots": {}
+    },
+    {
+      "action": "Talk_Normal",
+      "step": 0,
+      "loop": true,
+      "length": 120,
+      "bones": {
+        "arm_back_upper": {
+          "rotate": [
+            {
+              "frame": 0,
+              "value": 0.0,
+              "curve": "easeInOut"
+            },
+            {
+              "frame": 60,
+              "value": -2.0,
+              "curve": "easeInOut"
+            },
+            {
+              "frame": 120,
+              "value": 0.0,
+              "curve": "linear"
+            }
+          ]
+        },
+        "arm_front_upper": {
+          "rotate": [
+            {
+              "frame": 0,
+              "value": 0.0,
+              "curve": "easeInOut"
+            },
+            {
+              "frame": 60,
+              "value": 2.0,
+              "curve": "easeInOut"
+            },
+            {
+              "frame": 120,
+              "value": 0.0,
+              "curve": "linear"
+            }
+          ]
+        },
+        "head": {
+          "rotate": [
+            {
+              "frame": 0,
+              "value": 0.0,
+              "curve": "easeInOut"
+            },
+            {
+              "frame": 60,
+              "value": 2.0,
+              "curve": "easeInOut"
+            },
+            {
+              "frame": 120,
+              "value": 0.0,
+              "curve": "linear"
+            }
+          ]
+        },
+        "torso": {
+          "translate": [
+            {
+              "frame": 0,
+              "x": 0.0,
+              "y": 0.0,
+              "curve": "easeInOut"
+            },
+            {
+              "frame": 60,
+              "x": 0.0,
+              "y": 1.0,
+              "curve": "easeInOut"
+            },
+            {
+              "frame": 120,
+              "x": 0.0,
+              "y": 0.0,
+              "curve": "linear"
+            }
+          ]
+        }
+      },
+      "slots": {}
+    },
+    {
+      "action": "Talk_Surprised",
+      "step": 0,
+      "loop": false,
+      "length": 30,
+      "bones": {
+        "arm_back_upper": {
+          "rotate": [
+            {
+              "frame": 0,
+              "value": 0.0,
+              "curve": "easeInOut"
+            },
+            {
+              "frame": 6,
+              "value": -20.0,
+              "curve": "easeInOut"
+            },
+            {
+              "frame": 20,
+              "value": -12.0,
+              "curve": "linear"
+            }
+          ]
+        },
+        "hip": {
+          "translate": [
+            {
+              "frame": 0,
+              "x": 0.0,
+              "y": 0.0,
+              "curve": "easeInOut"
+            },
+            {
+              "frame": 6,
+              "x": 0.0,
+              "y": 6.0,
+              "curve": "easeInOut"
+            },
+            {
+              "frame": 14,
+              "x": 0.0,
+              "y": 0.0,
+              "curve": "linear"
+            }
+          ]
+        },
+        "arm_front_upper": {
+          "rotate": [
+            {
+              "frame": 0,
+              "value": 0.0,
+              "curve": "easeInOut"
+            },
+            {
+              "frame": 6,
+              "value": 25.0,
+              "curve": "easeInOut"
+            },
+            {
+              "frame": 20,
+              "value": 15.0,
+              "curve": "linear"
+            }
+          ]
+        },
+        "head": {
+          "rotate": [
+            {
+              "frame": 0,
+              "value": 0.0,
+              "curve": "easeInOut"
+            },
+            {
+              "frame": 6,
+              "value": 8.0,
+              "curve": "easeInOut"
+            },
+            {
+              "frame": 20,
+              "value": 4.0,
+              "curve": "linear"
+            }
+          ]
+        }
+      },
+      "slots": {}
+    }
+  ]
+}

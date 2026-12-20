@@ -1,0 +1,60 @@
+{
+    "version": 1,
+    "scenario": "St1_Test",
+    "nodes":
+    [
+        {
+            "id": 1,
+            "type": "Dialogue",
+            "comment": "【仮の台詞】話者の切り替えの確認。台詞は本人が書き直す",
+            "speaker": "CAESIUS",
+            "body": "よし、先に行ってくる。みんなはここで待っててくれ。",
+            "next": 2
+        },
+        {
+            "id": 2,
+            "type": "Dialogue",
+            "comment": "【仮の台詞】1ページに収まらない長さ → ページ送りの確認",
+            "speaker": "AURUM",
+            "body": "ちょっと待って、一人で行くつもり？ この先がどうなっているのか、まだ誰も見てきていないんだよ。手前の道も奥の道も崩れているかもしれないし、もし何かあったら呼んでも届かないかもしれない。だから、せめて私も一緒に行く。置いていかれる方が、ずっと心配なんだから。これはわがままじゃなくて、家族としてのお願い。分かった？",
+            "next": 3
+        },
+        {
+            "id": 3,
+            "type": "Choice",
+            "comment": "【仮】選択肢で分かれる確認",
+            "choices":
+            [
+                { "text": "一緒に行こう", "next": 4 },
+                { "text": "やっぱり一人で行く", "next": 5 }
+            ]
+        },
+        {
+            "id": 4,
+            "type": "Dialogue",
+            "speaker": "CAESIUS",
+            "body": "……分かった。ついて来てくれ。",
+            "next": 6
+        },
+        {
+            "id": 5,
+            "type": "Dialogue",
+            "speaker": "AURUM",
+            "body": "もう！ じゃあ、すぐ追いかけるからね！",
+            "next": 6
+        },
+        {
+            "id": 6,
+            "type": "Jump",
+            "comment": "【仮】Jump で合流する確認",
+            "next": 7
+        },
+        {
+            "id": 7,
+            "type": "Dialogue",
+            "speaker": "CAESIUS",
+            "body": "行こう。",
+            "next": -1
+        }
+    ]
+}

@@ -1,0 +1,9 @@
+{
+    "chapter": "Chapter1",
+    "steps":
+    [
+        { "type": "talk",  "name": "Ch1_01_Prologue",   "comment": "ステージ1の前の会話" },
+        { "type": "stage", "path": "asset/bin/data/SaveDataFolder/PrototypeStage.bin", "charas": ["CAESIUS"], "comment": "ステージ1（今はタイトルの Enter と同じステージ）" },
+        { "type": "talk",  "name": "Ch1_02_AfterStage1", "comment": "ステージ1の後の会話" }
+    ]
+}

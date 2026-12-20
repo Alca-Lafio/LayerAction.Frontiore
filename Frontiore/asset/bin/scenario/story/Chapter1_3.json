@@ -1,0 +1,9 @@
+{
+    "chapter": "Chapter1_3",
+    "steps":
+    [
+        { "type": "talk",  "name": "Ch1_04_ArgentoJoins", "comment": "（仮）" },
+        { "type": "stage", "path": "asset/bin/data/SaveDataFolder/PrototypeStage.bin", "comment": "（仮）ステージ1と同じ" },
+        { "type": "talk",  "name": "Ch1_02_AfterStage1", "comment": "（仮）使い回し" }
+    ]
+}

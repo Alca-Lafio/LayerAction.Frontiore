@@ -1,0 +1,27 @@
+# ===== 外部ライブラリ（README の「ビルド方法」で各自用意する） =====
+External/
+
+# ===== ビルドでできるもの =====
+x64/
+Debug/
+Release/
+*.aps
+
+# ===== Visual Studio の個人設定 =====
+.vs/
+*.user
+
+# ===== 遊ぶとできるもの =====
+# ストーリーの進み具合のセーブ（無ければ最初から始まる）
+Frontiore/asset/bin/data/SaveDataFolder/StorySave.json
+
+# ===== 第三者の素材（利用規約により、リポジトリには入れない） =====
+# 背景（ゲームまてりあるず）は Releases の zip にだけ入れる
+Frontiore/asset/image/background/*.jpg
+# BGM は今回の公開版では流さない
+Frontiore/asset/sound/bgm/*.mp3
+Frontiore/asset/sound/bgm/*.wav
+
+# ===== Windows が自動で作るもの =====
+desktop.ini
+Thumbs.db
